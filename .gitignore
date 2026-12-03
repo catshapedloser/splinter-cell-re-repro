@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+*.log
+*.iso
+*.xiso
+*.xbe
+*.app/
+captures/
+owner-disc/
